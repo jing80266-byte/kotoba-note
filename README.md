@@ -26,14 +26,15 @@ kotoba-note/
 
 ## 本機預覽
 直接以瀏覽器開啟 `index.html` 即可。
+網站連結：file:///C:/Users/ASUS/Downloads/kotoba-note-project/index.html
 
-## 發布到 GitHub Pages
-1. 在 GitHub 建立新的 Repository，例如 `kotoba-note`。
-2. 將本資料夾內所有檔案上傳至 Repository 根目錄。
-3. 進入 Repository 的 **Settings → Pages**。
-4. 在 **Build and deployment** 選擇 **Deploy from a branch**。
-5. Branch 選擇 `main`，資料夾選擇 `/(root)`，按下 Save。
-6. 等待部署完成，使用 Pages 顯示的網址瀏覽網站。
+## AGENTS.md 主要規則
+1. 專案目標： 定義網站為日語學習知識庫。
+2. 設計風格： 統一使用灰紫色系及簡約的版面設計。
+3. 技術規範： 使用 **HTML、CSS** 及 **JavaScript** 開發 。
+4. 檔案架構： 規範不同類型的檔案及網頁應放置的位置。
+5. 內容格式： 統一日語文法及單字的整理方式。
+6. 檢查規則： 新增或修改頁面後，確認連結、版面及內容是否正常。
 
 ## AI 開發規則
 開始新增或修改內容前，請先閱讀根目錄的 `AGENTS.md`。新增文法頁面時，遵守該文件中的內容格式、命名方式、相對路徑與品質檢查規範。
